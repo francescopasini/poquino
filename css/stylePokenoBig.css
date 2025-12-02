@@ -1,0 +1,174 @@
+@font-face{
+	font-family:"f-Base";
+	src:url("fonts/LucidaConsole.ttf")format("truetype");
+	font-weight:normal;
+	font-style:normal;
+}
+:root {
+    --f-grey:#444444;
+    --f-blue:#0088aa;
+
+    --f-light-grey:#5C5C5C;
+    --f-bg-grey:#efefef;
+    --f-border-grey:#d6d4cb;
+}
+html {
+  height: 100%;
+  box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+body {
+  position: relative;
+  margin: 0;
+  padding-bottom: 6rem;
+  min-height: 100%;
+  font-family: 'f-Base', Arial, sans-serif;
+}
+div.wrap { margin:0 auto; max-width:70em; padding-right:0.75em; padding-left:0.75em; }
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button { 
+  -webkit-appearance: none; 
+  margin: 0; 
+}
+/*****************  Main Generic	******************/
+section{
+	overflow: auto;
+}
+#wrap-section-top{
+	margin: 3% 10% 0% 5%;
+	overflow: auto;
+	position: relative;
+}
+#wrap-section-players{
+	margin: 0% 3%;
+	overflow: auto;
+	position: relative;
+}
+.wrap-section-buttons{
+		display: inline-block;
+	float: left;
+	width: 7.4%;
+	margin: 4% 1% 5% 0.4%;
+/*	margin: 1% 3%;
+	overflow: auto;
+	position: relative;
+*/}
+figure{
+	margin:0;
+}
+/*****************  Footer	******************/
+footer{
+	color: var(--f-grey);
+	text-align: center;
+	position: absolute;
+  	right: 0;
+  	bottom: 0;
+  	left: 0;
+  	padding: 20px;
+  	font-size: 1.2vw;
+}
+/*****************  Button  ******************/
+.button-pic{
+	width:100%;
+}
+/*****************  Player  ******************/
+.player{
+	display: inline-block;
+	float: left;
+	width: 22%;
+	margin: 0.8% 0.5% 0;
+}
+.player-name{
+	width: 100%;
+	height: 100%;
+    font-size: 3vw;
+    font-family: 'f-Base';
+    text-align: center;
+    /*border-radius: 5px;*/
+    border: none;
+    /*background-color: var(--f-bg-grey);*/
+    padding: 3px;
+    margin: 5% 0%;
+}
+.player-remove{
+	width: 2%;
+	position: absolute;
+}
+.player-pic{
+	width: 70%;
+	margin: 0% 15%;
+}
+.player-money{
+	width: 100%;
+	height: 100%;
+    font-size: 3.5vw;
+    font-family: 'f-Base';
+    text-align: center;
+    /*border-radius: 5px;*/
+    border: none;
+    /*background-color: var(--f-bg-grey);*/
+    padding: 10px;
+}
+
+/*****************  Prize  ******************/
+.prize{
+	display: inline-block;
+	float: left;
+	width: 11.4%;
+	margin: 0% 1.15%;
+}
+.prize-name{
+	width: 100%;
+	height: 100%;
+    font-size: 2vw;
+    font-family: 'f-Base';
+    text-align: center;
+    /*border-radius: 5px;*/
+    border: none;
+    /*background-color: var(--f-bg-grey);*/
+    margin: 1% 2% 7%;
+}
+.prize-pic{
+	width: 100%
+}
+.prize-money{
+	width: 100%;
+	height: 100%;
+    font-size: 3vw;
+    font-family: 'f-Base';
+    text-align: center;
+    /*border-radius: 5px;*/
+    border: none;
+    /*background-color: var(--f-bg-grey);*/
+    padding: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
